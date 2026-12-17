@@ -2,7 +2,7 @@
   "name": "alta36-mcp",
   "version": "1.0.0",
   "description": "B2B prospecting radar for Claude, Cursor and Codex: French companies with a fresh business event, with call script, LinkedIn note, email and meeting brief.",
-  "mcpName": "com.alta36/mcp",
+  "mcpName": "io.github.Alta-36/alta36-mcp",
   "license": "SEE LICENSE IN LICENSE",
   "author": "ALTA SAS (Alta36) <contact@alta36.com> (https://alta36.com/)",
   "homepage": "https://alta36.com/mcp/",

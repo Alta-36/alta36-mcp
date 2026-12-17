@@ -156,9 +156,10 @@ async function demo(cible) {
   }
   out('');
   out(gras('Brancher Alta36 MCP dans votre assistant'));
-  out('  Claude Code : claude mcp add alta36 -- npx -y alta36-mcp');
-  out('  Codex CLI   : codex mcp add alta36 -- npx -y alta36-mcp');
-  out('  Cursor      : {"mcpServers":{"alta36":{"command":"npx","args":["-y","alta36-mcp"]}}}');
+  out('  Claude Code : claude mcp add alta36 -- npx -y github:Alta-36/alta36-mcp');
+  out('  Codex CLI   : codex mcp add alta36 -- npx -y github:Alta-36/alta36-mcp');
+  out('  Cursor      : {"mcpServers":{"alta36":{"command":"npx","args":["-y","github:Alta-36/alta36-mcp"]}}}');
+  out('  (Node.js 20 et Git ; sans Git : npx -y https://github.com/Alta-36/alta36-mcp/archive/refs/heads/main.tar.gz)');
   out('');
   out('Radar complet renouvelé chaque semaine, essai 7 jours à 0 € : ' + SITE);
 }
@@ -166,9 +167,9 @@ async function demo(cible) {
 const AIDE = `Alta36 MCP ${VERSION} · radar de prospection B2B pour Claude, Cursor et Codex
 
 Usage :
-  npx -y alta36-mcp                 serveur MCP (stdio), à déclarer dans votre assistant
-  npx -y alta36-mcp --demo [site]   démo dans le terminal (par défaut cobatec.fr)
-  npx -y alta36-mcp --version
+  npx -y github:Alta-36/alta36-mcp                 serveur MCP (stdio), à déclarer dans votre assistant
+  npx -y github:Alta-36/alta36-mcp --demo [site]   démo dans le terminal (par défaut cobatec.fr)
+  npx -y github:Alta-36/alta36-mcp --version
 
 Outils : trouver_acheteurs, radar_de_la_semaine. ${SITE}`;
 

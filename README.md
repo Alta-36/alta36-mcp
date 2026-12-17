@@ -9,26 +9,26 @@ Nothing is sent. You call and write from your own tools, and your assistant rewr
 ## Try it in 10 seconds
 
 ```bash
-npx -y alta36-mcp --demo
-npx -y alta36-mcp --demo coudac.com
+npx -y github:Alta-36/alta36-mcp --demo
+npx -y github:Alta-36/alta36-mcp --demo coudac.com
 ```
 
 No account, no API key, no network call. The demo runs the same search as the MCP tool and prints 10 buyers with their dated fact, then the four angles for the first account.
 
 ## Install in your assistant
 
-Node.js 20 or later.
+Node.js 20 or later, and Git: `npx` fetches the package from this public repository, no npm account involved. Without Git, use `https://github.com/Alta-36/alta36-mcp/archive/refs/heads/main.tar.gz` in place of `github:Alta-36/alta36-mcp`.
 
 **Claude Code**
 
 ```bash
-claude mcp add alta36 -- npx -y alta36-mcp
+claude mcp add alta36 -- npx -y github:Alta-36/alta36-mcp
 ```
 
 **Codex CLI**
 
 ```bash
-codex mcp add alta36 -- npx -y alta36-mcp
+codex mcp add alta36 -- npx -y github:Alta-36/alta36-mcp
 ```
 
 **Cursor** (`.cursor/mcp.json`) and any client that reads an `mcpServers` block, including Claude Desktop (`claude_desktop_config.json`):
@@ -36,12 +36,12 @@ codex mcp add alta36 -- npx -y alta36-mcp
 ```json
 {
   "mcpServers": {
-    "alta36": { "command": "npx", "args": ["-y", "alta36-mcp"] }
+    "alta36": { "command": "npx", "args": ["-y", "github:Alta-36/alta36-mcp"] }
   }
 }
 ```
 
-**Claude Desktop extension**: download `alta36-mcp.mcpb` from [alta36.com/mcp](https://alta36.com/mcp/) and open it.
+**Claude Desktop extension**: download `alta36-mcp.mcpb` from [alta36.com/mcp](https://alta36.com/mcp/) or from the [releases of this repository](https://github.com/Alta-36/alta36-mcp/releases) and open it.
 
 Then ask, by keyboard or voice:
 
