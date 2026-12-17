@@ -1,0 +1,8 @@
+node_modules/
+*.tgz
+*.mcpb
+*.pem
+*.key
+.env
+.env.*
+.DS_Store

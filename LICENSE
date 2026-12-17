@@ -1,0 +1,29 @@
+Alta36 MCP
+Copyright (c) 2026 ALTA SAS (Alta36), 8 rue Lancret, 75016 Paris, France
+
+1. Code (bin/ and lib/moteur.js, lib/angles.js) : MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Data extract (lib/data.js, lib/radar.js, lib/domaines.js)
+
+The dated extract of the Alta36 radar shipped with this package is provided
+for evaluation of Alta36 MCP inside your own assistant. All rights reserved by
+ALTA SAS. Redistribution, resale or bulk reuse of the extract outside this
+package is not permitted without written consent (contact@alta36.com).

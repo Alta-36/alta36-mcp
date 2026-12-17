@@ -1,0 +1,53 @@
+{
+  "name": "alta36-mcp",
+  "version": "1.0.0",
+  "description": "B2B prospecting radar for Claude, Cursor and Codex: French companies with a fresh business event, with call script, LinkedIn note, email and meeting brief.",
+  "mcpName": "com.alta36/mcp",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "ALTA SAS (Alta36) <contact@alta36.com> (https://alta36.com/)",
+  "homepage": "https://alta36.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alta-36/alta36-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Alta-36/alta36-mcp/issues",
+    "email": "contact@alta36.com"
+  },
+  "bin": {
+    "alta36-mcp": "bin/alta36-mcp.cjs"
+  },
+  "main": "bin/alta36-mcp.cjs",
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "README.fr.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/alta36-mcp.cjs",
+    "demo": "node bin/alta36-mcp.cjs --demo"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "cursor",
+    "codex",
+    "b2b",
+    "prospecting",
+    "sales",
+    "lead-generation",
+    "buying-signals",
+    "france",
+    "prospection",
+    "alta36"
+  ]
+}

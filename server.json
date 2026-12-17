@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.alta36/mcp",
+  "title": "Alta36 MCP",
+  "description": "B2B prospecting radar for France: fresh, dated company events, with call, LinkedIn and email drafts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://alta36.com/mcp/",
+  "repository": {
+    "url": "https://github.com/Alta-36/alta36-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://alta36.com/mcp/alta36-mcp-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://alta36.com/mcp/alta36-mcp.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "alta36-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
